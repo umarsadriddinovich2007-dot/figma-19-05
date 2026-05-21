@@ -1,0 +1,512 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+   
+}
+body{
+    font-family: sans-serif;
+    background-color: black;
+}
+.container{
+max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    color: white;
+}
+.wrapper__header{
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar__header{
+    display: flex;
+    gap: 40px;
+   
+}
+
+a{
+    color: white;
+}
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.section__card{
+    display: flex;
+width: 141.8299865722656px;
+height: 47.380001068115234px;
+
+}
+.card{
+    width: 35.189998626708984px;
+height: 35.189998626708984px;
+justify-content: center;
+border-radius: 50%;
+border: 2px solid #00EEFF;
+text-align: center;
+padding: 2px;
+}
+
+.cardd{
+    margin-top: 5px;
+    text-align: center;
+}
+.section__list{
+    line-height: 35px;
+}
+.h1{
+    font-size: 45px;
+}
+.h2{
+    font-size: 30px;
+}
+.h22{
+    font-size: 30px;
+}
+
+.section__katta{
+width: 504px;
+height: 611.6699829101562px;
+margin-top: 20px;
+}
+.section__header{
+padding-bottom: 60px;
+margin-right: 210px;
+}
+
+
+.btn {
+position: relative;
+padding: 1rem 2rem;
+font-size: 1rem;
+font-weight: 600;
+color: white;
+background: none;
+border: 2px solid #646cff;
+border-radius: 50px;
+cursor: pointer;
+overflow: hidden;
+transition: all 0.3s ease;
+}
+
+.glitch {
+  text-shadow: 0.05em 0 0 rgba(255, 0, 0, 0.75),
+    -0.025em -0.05em 0 rgba(0, 255, 0, 0.75),
+    0.025em 0.05em 0 rgba(0, 0, 255, 0.75);
+}
+
+.glitch:hover {
+  animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+}
+
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-4px, 4px);
+  }
+  40% {
+    transform: translate(-4px, -4px);
+  }
+  60% {
+    transform: translate(4px, 4px);
+  }
+  80% {
+    transform: translate(4px, -4px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+
+
+
+
+
+
+
+.main__cardlar{
+width: 380.2699890136719px;
+height: 369px;
+border-radius: 20px;
+border-width: 2px;
+
+background-color: #1F242D;
+}
+.our{
+    text-align: center;
+}
+
+.main__img {
+   text-align: center;
+   padding-top: 25px;
+}
+.web {
+    text-align: center;
+    padding-top: 20px;
+}
+.wer {
+    text-align: center;
+    padding-top: 20px;
+}
+.main__btn {
+    text-align: center;
+ margin-top: 60px;
+
+
+}
+.btnn{
+        width: 151px;
+height: 45px;
+border-radius: 40px;
+border: none;
+}
+.main{
+    display: flex;
+    gap: 20px;
+    padding-top: 40px;
+}
+
+
+/* body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a1a;
+  font-family: "Inter", sans-serif;
+} */
+
+.btn {
+  position: relative;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: none;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+margin-left: 100px;
+margin-top: 40px;
+}
+
+.liquid {
+  background: linear-gradient(#646cff 0 0) no-repeat calc(200% - var(--p, 0%))
+    100% / 200% var(--p, 0.2em);
+  transition: 0.3s var(--t, 0s),
+    background-position 0.3s calc(0.3s - var(--t, 0s));
+    text-align: center;
+}
+
+.liquid:hover {
+  --p: 100%;
+  --t: 0.3s;
+  color: #fff;
+}
+.pro{
+    text-align: center;
+  padding-top: 40px;
+}
+.main__list{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+  flex-wrap: wrap;
+ margin-top: 80px;
+ gap: 20px;
+}
+.main__nav{
+    width: 376.94000244140625px;
+height: 251.6699981689453px;
+border-radius: 20px;
+
+}
+.main__header{
+    background-color: #323946;
+    width: 1200px;
+height: 700px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+.contact-box{
+    gap: 20px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-box input{
+  display: flex;
+    border: 2px solid #00eeff;
+  width: 343px;
+height: 55px;
+border-radius: 8px;
+margin: 10px;
+}
+
+.katta__foter{
+    width: 730px;
+height: 280px;
+border-radius: 8px;
+background-color: #323946;
+margin-left: 216px;
+}
+.me{
+    text-align: center;
+}
+
+
+.Footer{
+ text-align: center;
+}
+
+.send{
+align-items: center;
+justify-content: center;
+display: flex;
+padding-top: 30px;
+}
+.footerr__btn{
+       width: 186.1300048828125px;
+height: 45px;
+border-radius: 40px;
+   border: 3px solid #00eeff;
+
+   
+}
+
+.oxirgi{
+    display: flex;
+    justify-content: space-between;
+    width: 1200px;
+height: 80px;
+background-color: #323946;
+}
+.kichik__kard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+}
+.kattaa {
+  margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 40px;
+    width: 40px;
+height: 40px;
+border-radius: 8px;
+background-color: #00EEFF;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Tablet */
+@media (max-width: 992px){
+
+    .wrapper__header{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section__header{
+        margin-right: 0;
+        padding-bottom: 30px;
+    }
+
+    .section__katta{
+        width: 100%;
+        height: auto;
+    }
+
+    .main{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main__header{
+        width: 100%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .main__nav{
+        width: 45%;
+        height: auto;
+    }
+
+    .katta__foter{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .oxirgi{
+        width: 100%;
+    }
+}
+
+
+/* Telefon */
+@media (max-width: 768px){
+
+    .container{
+        padding: 15px;
+    }
+
+    .navbar__header{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .h1{
+        font-size: 35px;
+    }
+
+    .h2,
+    .h22{
+        font-size: 24px;
+    }
+
+    .section{
+        flex-direction: column;
+    }
+
+    .section__header{
+        text-align: center;
+    }
+
+    .btn{
+        margin-left: 0;
+    }
+
+    .main{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__cardlar{
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .main__header{
+        width: 100%;
+        height: auto;
+    }
+
+    .main__list{
+        margin-top: 40px;
+    }
+
+    .main__nav{
+        width: 100%;
+        height: auto;
+    }
+
+    .main__nav img{
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .contact-box{
+        flex-direction: column;
+    }
+
+    .input__div,
+    .input{
+        width: 100%;
+    }
+
+    .contact-box input{
+        width: 100%;
+    }
+
+    .katta__foter{
+        width: 100%;
+        height: 200px;
+        margin-left: 0;
+    }
+
+    .oxirgi{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        height: auto;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .kichik__kard{
+        margin-left: 0;
+    }
+
+    .kattaa{
+        margin-right: 0;
+    }
+}
+
+
+/* Kichik telefon */
+@media (max-width: 480px){
+
+    .h1{
+        font-size: 28px;
+    }
+
+    .h2,
+    .h22{
+        font-size: 20px;
+    }
+
+    .btn{
+        width: 100%;
+    }
+
+    .footerr__btn{
+        width: 100%;
+    }
+
+    .main__cardlar{
+        padding: 20px;
+    }
+}
